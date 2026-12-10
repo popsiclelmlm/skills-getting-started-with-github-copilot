@@ -70,8 +70,47 @@ section h3 {
   color: #0066cc;
 }
 
+.activity-card h5 {
+  margin-bottom: 5px;
+}
+
 .activity-card p {
   margin-bottom: 8px;
+}
+
+.activity-card ul {
+  margin: 0 0 8px;
+  list-style: none;
+}
+
+.activity-card li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  overflow-wrap: anywhere;
+}
+
+.delete-participant-button {
+  flex: 0 0 auto;
+  padding: 5px;
+  background: transparent;
+  color: #c62828;
+}
+
+.delete-participant-button:hover {
+  background: #ffebee;
+}
+
+.delete-participant-button svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
 }
 
 .form-group {
